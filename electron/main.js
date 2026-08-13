@@ -1,4 +1,4 @@
-¬const {
+const {
     app,
     BrowserWindow,
     shell,
@@ -563,4 +563,4 @@ app.on("window-all-closed", (() => {
         browserWindow && browserWindow.webContents && browserWindow.webContents.send("tas-tool-set-visibility", visibleArray)
     })),
     browserWindow.loadFile("index.html")
-})
+}));

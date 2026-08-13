@@ -1,5 +1,3 @@
-
-}
 {
   "productName": "PolyTrack",
   "version": "0.5.1",
@@ -61,3 +59,4 @@
     "update-capacitor-icons": "npx @capacitor/assets generate --iconBackgroundColor #28346a --iconBackgroundColorDark #28346a --splashBackgroundColor #28346a --splashBackgroundColorDark #28346a --android --assetPath \"./android/resources\"",
     "android": "cross-env TARGET=capacitor API_URL=http://localhost:8000/ webpack --mode=development && npx cap sync && npx cap run android"
   }
+}

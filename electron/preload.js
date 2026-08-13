@@ -1,4 +1,3 @@
-);
 const {
     contextBridge,
     ipcRenderer
@@ -84,3 +83,4 @@ window.addEventListener('DOMContentLoaded', () => {
             triggerTasKey();
         }
     }, true);
+});

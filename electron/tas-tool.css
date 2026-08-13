@@ -1,4 +1,4 @@
-});body{margin:0;font-family:sans-serif;background:#1e1e28;color:#eee;height:100vh;display:flex;flex-direction:column}
+body{margin:0;font-family:sans-serif;background:#1e1e28;color:#eee;height:100vh;display:flex;flex-direction:column}
 header{padding:12px 16px;border-bottom:1px solid #2a2a3a}
 main{padding:16px;display:grid;grid-template-columns:240px 1fr;grid-template-rows:140px 1fr auto auto;gap:12px;flex:1 1 auto;min-height:0}
 label{font-size:12px;color:#bbb}
@@ -47,4 +47,4 @@ button:disabled{opacity:.6;cursor:default}
 /* Decoded overlay for command expand/collapse */
 .decoded-overlay{position:absolute;pointer-events:none;z-index:5}
 .tas-cmd-arrow{position:absolute;width:16px;height:16px;line-height:16px;text-align:center;font-size:10px;border:none;border-radius:3px;background:#2f37b8;color:#fff;cursor:pointer;padding:0;pointer-events:auto}
-/* tooltip removed; expanded inputs now inline in textarea
+/* tooltip removed; expanded inputs now inline in textarea */
